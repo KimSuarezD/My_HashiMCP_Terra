@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "hashicorp-terraform": {
+      "command": "node",
+      "args": ["C:\\Users\\aaKSuarez\\hashiMCP\\dist\\index.js"],
+      "env": {}
+    }
+  }
+}
