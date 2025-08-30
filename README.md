@@ -13,8 +13,8 @@ A Model Context Protocol (MCP) server that provides AI assistants with tools for
 
 ```bash
 # Clone the repository
-git clone <repository-url>
-cd hashiMCP
+git clone https://github.com/aaKSuarez/My_HashiMCP_Terra.git
+cd My_HashiMCP_Terra
 
 # Install dependencies
 npm install
@@ -34,7 +34,7 @@ Add to your Claude Desktop configuration (`claude_desktop_config.json`):
   "mcpServers": {
     "hashicorp-terraform": {
       "command": "node",
-      "args": ["C:\\Users\\aaKSuarez\\hashiMCP\\dist\\index.js"]
+      "args": ["/path/to/My_HashiMCP_Terra/dist/index.js"]
     }
   }
 }
@@ -49,7 +49,7 @@ Configure in `.vscode/mcp.json`:
   "mcpServers": {
     "hashicorp-terraform": {
       "command": "node",
-      "args": ["C:\\Users\\aaKSuarez\\hashiMCP\\dist\\index.js"],
+      "args": ["/path/to/My_HashiMCP_Terra/dist/index.js"],
       "env": {}
     }
   }
